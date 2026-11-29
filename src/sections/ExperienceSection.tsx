@@ -3,9 +3,23 @@ import facultyOfComputerScienceUniversityOfIndonesiaLogo from '../assets/logos/f
 import ddp0Logo from '../assets/logos/ddp0.jpg';
 import gcaLogo from '../assets/logos/gca-logo.jpg';
 import pplLogo from '../assets/logos/ppl.png';
+import mstLogo from '../assets/logos/mst-logo.jpg'; 
 import { FadeIn } from '../components/FadeIn';
 
 const Experiences = [
+  {
+    logo: mstLogo,
+    title: 'Software Developer',
+    subtitle: 'PT Mitra Solusi Telematika (Internship) · July 2026 - Present',
+    points: [
+      "Collaborated within an Agile/Scrum team alongside senior developers, Tech Leads, System Analysts, and QA engineers through Daily Scrums, code reviews, and SIT/UAT cycles to clarify business rules and ship production-ready features.",
+      "Engineered full-stack features and resolved UAT/production issues across enterprise procurement and HR platforms (SCCP One and Talent Management) using .NET, React JS, TypeScript, and Microsoft SQL Server.",
+      "Analyzed & Eliminated Request Timeout (RTO) bottlenecks on high-volume Purchase Order lists by tuning SQL Server table indexes and implementing adaptive pagination direction, significantly reducing query response times.",
+      "Implemented granular Role-Based Access Control (RBAC) visibility by Plant/Purchasing Group, tri-state compliance workflows (SHE Review), and direct Amazon S3 Presigned URL transfers supporting up to 50 MB evidence uploads.",
+      "Configured automated testing and Static Application Security Testing (SAST / SonarQube) quality gates across multiple CI/CD project pipelines, before giving them to their perspective Development Teams.",
+      "Built an internal Node.js IoT/RFID local simulator (Zebra IoT Connector) featuring scan deduplication and SAP mock integration, alongside a Keycloak OIDC Single Sign-On (SSO) authentication prototype."
+    ]
+  },
   {
     logo: gcaLogo,
     title: "Backend Developer",

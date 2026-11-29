@@ -7,8 +7,8 @@ export default function Navbar() {
 
     const navLinks = [
         { name: 'About', icon: <Home size={18} />, href: '#about' },
-        { name: 'Projects', icon: <Box size={18} />, href: '#projects' },
         { name: 'Experience', icon: <Feather size={18} />, href: '#experience' },
+        { name: 'Projects', icon: <Box size={18} />, href: '#projects' },
         { name: 'Contact', icon: <User size={18} />, href: '#contact' },
     ];
 
